@@ -1,0 +1,33 @@
+
+
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: lightgray;
+}
+
+input {
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background-color: green;
+    color: white;
+}
+
+.innerStyle {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    border: 1px solid black;
+    border-radius: 15px;
+    width: 300px;
+}
+
+img {
+    width: 200px;
+    margin: 10px;
+    border-radius: 10px;
+}
